@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[context.production.environment]
+  NEXT_PUBLIC_SUPABASE_URL = "https://ikjxetnkhkepwgwtydoq.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "sb_publishable_9g-tLorV_9nzWuhPkwpmgg_2C1IHD6s"
+
+[context.deploy-preview.environment]
+  NEXT_PUBLIC_SUPABASE_URL = "https://ikjxetnkhkepwgwtydoq.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "sb_publishable_9g-tLorV_9nzWuhPkwpmgg_2C1IHD6s"
+
+[context.branch-deploy.environment]
+  NEXT_PUBLIC_SUPABASE_URL = "https://ikjxetnkhkepwgwtydoq.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "sb_publishable_9g-tLorV_9nzWuhPkwpmgg_2C1IHD6s"
